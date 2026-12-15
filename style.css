@@ -1,0 +1,19 @@
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+figure { margin: 0; }
+
+.photo {
+  display: block;
+  width: 100%;
+  height: 240px;
+  background: #30363d;
+  border-radius: 12px;
+}
+
+.fill    { object-fit: fill; }     /* stretches */
+.cover   { object-fit: cover; }    /* fills the area, crops the rest */
+.contain { object-fit: contain; }  /* shows everything, leaves space */

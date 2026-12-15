@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS for Images: object-fit, aspect-ratio and Responsive Photos | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/css-images-object-fit-aspect-ratio-responsive/">
+  <style>
+    /* demo page background and font */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="photos">
+    <figure><img class="photo fill" src="photo.svg" alt="Mountains"><figcaption>fill (default)</figcaption></figure>
+    <figure><img class="photo cover" src="photo.svg" alt="Mountains"><figcaption>cover</figcaption></figure>
+    <figure><img class="photo contain" src="photo.svg" alt="Mountains"><figcaption>contain</figcaption></figure>
+  </div>
+</body>
+</html>
